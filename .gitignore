@@ -1,0 +1,46 @@
+# BeyondChats Scraper - Repository Root .gitignore
+
+# Backend (Laravel)
+backend/laravel/vendor/
+backend/laravel/.env
+backend/laravel/storage/logs/*.log
+backend/laravel/storage/framework/cache/*
+backend/laravel/storage/framework/sessions/*
+backend/laravel/storage/framework/views/*
+backend/laravel/bootstrap/cache/*
+backend/laravel/.phpunit.result.cache
+backend/laravel/*.sqlite
+backend/laravel/node_modules/
+
+# Frontend (Next.js/React)
+frontend/react/.next/
+frontend/react/out/
+frontend/react/build/
+frontend/react/dist/
+frontend/react/node_modules/
+frontend/react/.env*.local
+
+# Scripts (Node.js)
+scripts/nodejs/node_modules/
+scripts/nodejs/*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+*.log
+*.local
+.temp/
+.tmp/
