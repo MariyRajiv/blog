@@ -1,0 +1,32 @@
+{
+  "name": "blog-enrichment-scripts",
+  "version": "1.0.0",
+  "description": "Node.js scripts for blog content enrichment using SerpAPI and Gemini",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "enrich": "node src/index.js --enrich",
+    "enrich:latest": "node src/index.js --enrich-latest",
+    "enrich:all": "node src/index.js --enrich-all",
+    "test": "node --test"
+  },
+  "keywords": [
+    "blog",
+    "scraper",
+    "gemini",
+    "serpapi",
+    "enrichment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "@google/generative-ai": "^0.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
