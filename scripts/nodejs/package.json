@@ -1,0 +1,24 @@
+{
+  "name": "beyondchats-scripts",
+  "version": "1.0.0",
+  "description": "Node.js scripts for BeyondChats scraper - Phase 2",
+  "main": "index.js",
+  "scripts": {
+    "google": "node google-scraper.js",
+    "enhance": "node ai-enhancer.js",
+    "scrape": "node google-scraper.js"
+  },
+  "keywords": [
+    "scraper",
+    "beyondchats",
+    "google",
+    "ai",
+    "gemini"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.0",
+    "puppeteer": "^21.0.0"
+  }
+}

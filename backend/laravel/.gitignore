@@ -1,0 +1,62 @@
+# Dependencies / Composer
+vendor/
+vendor_bundled/
+
+# Build artifacts
+build/
+.artifacts/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Laravel specific
+storage/
+bootstrap/cache/
+*.log
+.phpunit.result.cache
+
+# Testing
+.phpunit.cache/
+
+# Database
+*.sqlite
+*.db
+*.sql
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node.js (for any frontend scripts)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next.js (frontend)
+.next/
+out/
+build/
+dist/
+
+# IDE files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Misc
+*.local
